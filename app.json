@@ -7,9 +7,10 @@
     "icon": "./assets/images/icon.png",
     "scheme": "testkb",
     "userInterfaceStyle": "automatic",
-    "newArchEnabled": true,
+    "newArchEnabled": false,
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.angelika-serwa.testkb"
     },
     "android": {
       "adaptiveIcon": {
